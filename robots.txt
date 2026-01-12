@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mazayed905.github.io/diwandrzayed/sitemap.xml
